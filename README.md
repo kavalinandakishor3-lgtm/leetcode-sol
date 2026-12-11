@@ -20,6 +20,7 @@
 | [0046-permutations](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
+| [0162-find-peak-element](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0162-find-peak-element) |
 | [0219-contains-duplicate-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0219-contains-duplicate-ii) |
 ## Backtracking
 |  |
@@ -60,4 +61,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
+## Binary Search
+|  |
+| ------- |
+| [0162-find-peak-element](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0162-find-peak-element) |
 <!---LeetCode Topics End-->
