@@ -24,6 +24,7 @@
 | [0162-find-peak-element](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0162-find-peak-element) |
 | [0219-contains-duplicate-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0219-contains-duplicate-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0540-single-element-in-a-sorted-array) |
+| [0875-koko-eating-bananas](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0875-koko-eating-bananas) |
 ## Backtracking
 |  |
 | ------- |
@@ -69,4 +70,5 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0162-find-peak-element) |
 | [0540-single-element-in-a-sorted-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0540-single-element-in-a-sorted-array) |
+| [0875-koko-eating-bananas](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0875-koko-eating-bananas) |
 <!---LeetCode Topics End-->
