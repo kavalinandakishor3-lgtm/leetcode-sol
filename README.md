@@ -42,6 +42,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0022-generate-parentheses](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0022-generate-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0131-palindrome-partitioning) |
+| [0424-longest-repeating-character-replacement](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0424-longest-repeating-character-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -62,11 +63,13 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0128-longest-consecutive-sequence](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
 | [0219-contains-duplicate-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0219-contains-duplicate-ii) |
+| [0424-longest-repeating-character-replacement](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0424-longest-repeating-character-replacement) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0219-contains-duplicate-ii) |
+| [0424-longest-repeating-character-replacement](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0424-longest-repeating-character-replacement) |
 | [1004-max-consecutive-ones-iii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Union-Find
