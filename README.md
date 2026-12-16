@@ -102,4 +102,8 @@
 | [0930-binary-subarrays-with-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
