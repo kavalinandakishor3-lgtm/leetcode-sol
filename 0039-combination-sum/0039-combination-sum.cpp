@@ -1,22 +1,26 @@
 class Solution {
 public:
-    void geptar(vector<vector<int>> &ans,vector<int>& can, int tar,int id,int sum,vector<int> &arr){
-        if(sum==tar){
-            ans.push_back({arr});
+    void com(int id,int tar,vector<int> &arr,vector<int> &ds,vector<vector<int>> &ans){
+        int n=arr.size();
+        if(id==n){
+            if(tar==0){
+                ans.push_back(ds);
+            }
             return;
         }
-        if(sum > tar || id>=can.size()){
-            return;
+        if(arr[id]<=tar){
+            ds.push_back(arr[id]);
+            com(id,tar-arr[id],arr,ds,ans);
+            ds.pop_back();
         }
-        arr.push_back(can[id]);
-        geptar(ans,can,tar,id,sum+can[id],arr);
-        arr.pop_back();
-        geptar(ans,can,tar,id+1,sum,arr);
+        com(id+1,tar,arr,ds,ans);
     }
-    vector<vector<int>> combinationSum(vector<int>& can, int tar) {
-        vector<int> arr;
+    vector<vector<int>> combinationSum(vector<int>& arr, int tar) {
+        vector<int> ds;
         vector<vector<int>> ans;
-        geptar(ans,can,tar,0,0,arr);
+        int id=0;
+        com(id,tar,arr,ds,ans);
+
         return ans;
     }
 };
