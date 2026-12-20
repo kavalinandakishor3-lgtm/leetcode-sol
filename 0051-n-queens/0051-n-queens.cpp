@@ -25,7 +25,7 @@ public:
     }
     void nq(vector<string> &board,int row,int n,vector<vector<string>> &ans){
         if(row==n){
-            ans.push_back({board});
+            ans.push_back(board);
             return;
         }
         for(int j=0;j<n;j++){
