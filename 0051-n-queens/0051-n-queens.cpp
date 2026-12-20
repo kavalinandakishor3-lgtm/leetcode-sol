@@ -1,38 +1,38 @@
 class Solution {
 public:
     bool issafe(vector<string> &board,int row,int col,int n){
-        for(int j=0;j<n;j++){
-            if(board[row][j]=='Q'){
-                return false;
-            }
+        int r=row;
+        int c=col;
+        while(row>=0 && col>=0){
+            if(board[row][col]=='Q') return false;
+            row--;
+            col--;
         }
-        for(int i=0;i<n;i++){
-            if(board[i][col]=='Q'){
-                return false;
-            }
+        row=r;
+        col=c;
+        while(col>=0){
+            if(board[row][col]=='Q') return false;
+            col--;
         }
-        for(int i=row,j=col;i>=0 && j>=0;i--,j--){
-            if(board[i][j]=='Q'){
-                return false;
-            }
-        }
-        for(int i=row,j=col;i>=0 && j<n;i--,j++){
-            if(board[i][j]=='Q'){
-                return false;
-            }
+        row=r;
+        col=c;
+        while(row<n && col>=0){
+            if(board[row][col]=='Q') return false;
+            row++;
+            col--;
         }
         return true;
     }
-    void nq(vector<string> &board,int row,int n,vector<vector<string>> &ans){
-        if(row==n){
+    void nq(vector<string> &board,int col,int n,vector<vector<string>> &ans){
+        if(col==n){
             ans.push_back(board);
             return;
         }
-        for(int j=0;j<n;j++){
-            if(issafe(board,row,j,n)){
-                board[row][j]='Q';
-                nq(board,row+1,n,ans);
-                board[row][j]='.';
+        for(int row=0;row<n;row++){
+            if(issafe(board,row,col,n)){
+                board[row][col]='Q';
+                nq(board,col+1,n,ans);
+                board[row][col]='.';
             }
         }
     }
