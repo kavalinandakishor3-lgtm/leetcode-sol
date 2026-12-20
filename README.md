@@ -16,6 +16,7 @@
 ## Array
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0051-n-queens) |
@@ -35,6 +36,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0051-n-queens) |
@@ -68,6 +70,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0037-sudoku-solver](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0037-sudoku-solver) |
 | [0128-longest-consecutive-sequence](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0142-linked-list-cycle-ii) |
@@ -148,5 +151,14 @@
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0051-n-queens) |
+## Matrix
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
