@@ -18,6 +18,7 @@
 | ------- |
 | [0039-combination-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
@@ -36,6 +37,7 @@
 | [0022-generate-parentheses](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0131-palindrome-partitioning) |
@@ -143,4 +145,8 @@
 | [0002-add-two-numbers](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0206-reverse-linked-list) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
