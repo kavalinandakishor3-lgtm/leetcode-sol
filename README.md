@@ -28,6 +28,7 @@
 | [0219-contains-duplicate-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0239-sliding-window-maximum) |
 | [0410-split-array-largest-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0410-split-array-largest-sum) |
+| [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0540-single-element-in-a-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0875-koko-eating-bananas) |
 | [0930-binary-subarrays-with-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0930-binary-subarrays-with-sum) |
@@ -78,6 +79,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0160-intersection-of-two-linked-lists) |
 | [0219-contains-duplicate-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0424-longest-repeating-character-replacement) |
+| [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
 | [0930-binary-subarrays-with-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0930-binary-subarrays-with-sum) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Sliding Window
@@ -181,4 +183,12 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0239-sliding-window-maximum) |
+## Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
