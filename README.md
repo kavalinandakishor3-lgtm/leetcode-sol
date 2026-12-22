@@ -36,6 +36,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2104-sum-of-subarray-ranges](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2104-sum-of-subarray-ranges) |
 ## Backtracking
 |  |
 | ------- |
@@ -192,10 +193,12 @@
 | [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0907-sum-of-subarray-minimums) |
+| [2104-sum-of-subarray-ranges](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0907-sum-of-subarray-minimums) |
+| [2104-sum-of-subarray-ranges](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
