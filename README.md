@@ -29,6 +29,7 @@
 | [0239-sliding-window-maximum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0239-sliding-window-maximum) |
 | [0410-split-array-largest-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0410-split-array-largest-sum) |
 | [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0540-single-element-in-a-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0875-koko-eating-bananas) |
 | [0930-binary-subarrays-with-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0930-binary-subarrays-with-sum) |
@@ -187,8 +188,10 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0503-next-greater-element-ii) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
