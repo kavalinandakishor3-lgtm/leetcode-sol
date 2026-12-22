@@ -54,6 +54,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0022-generate-parentheses](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0022-generate-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0131-palindrome-partitioning) |
+| [0402-remove-k-digits](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0424-longest-repeating-character-replacement) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Dynamic Programming
@@ -113,6 +114,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0410-split-array-largest-sum) |
 ## Prefix Sum
 |  |
@@ -190,6 +192,7 @@
 ## Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0907-sum-of-subarray-minimums) |
@@ -197,6 +200,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0907-sum-of-subarray-minimums) |
