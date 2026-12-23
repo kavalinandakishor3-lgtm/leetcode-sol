@@ -22,6 +22,7 @@
 | [0051-n-queens](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -62,6 +63,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0022-generate-parentheses) |
+| [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
 | [0131-palindrome-partitioning](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0410-split-array-largest-sum) |
 | [0907-sum-of-subarray-minimums](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0907-sum-of-subarray-minimums) |
@@ -170,6 +172,7 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0037-sudoku-solver) |
+| [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
 ## Dancing Links
 |  |
 | ------- |
@@ -195,6 +198,7 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0503-next-greater-element-ii) |
@@ -204,6 +208,7 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0503-next-greater-element-ii) |
