@@ -21,6 +21,7 @@
 | [0046-permutations](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
