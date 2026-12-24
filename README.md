@@ -85,6 +85,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0160-intersection-of-two-linked-lists) |
 | [0219-contains-duplicate-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0424-longest-repeating-character-replacement) |
@@ -141,6 +142,7 @@
 | [0061-rotate-list](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0876-middle-of-the-linked-list) |
@@ -220,4 +222,12 @@
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0735-asteroid-collision) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
