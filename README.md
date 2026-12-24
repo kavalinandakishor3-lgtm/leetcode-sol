@@ -43,6 +43,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2104-sum-of-subarray-ranges](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2104-sum-of-subarray-ranges) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Backtracking
 |  |
 | ------- |
@@ -132,6 +133,7 @@
 | [0410-split-array-largest-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0678-valid-parenthesis-string) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -139,6 +141,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Math
 |  |
 | ------- |
@@ -166,6 +169,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0876-middle-of-the-linked-list) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -199,6 +203,7 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0239-sliding-window-maximum) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -246,4 +251,5 @@
 |  |
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0435-non-overlapping-intervals) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 <!---LeetCode Topics End-->
