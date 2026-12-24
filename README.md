@@ -32,6 +32,7 @@
 | [0219-contains-duplicate-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0239-sliding-window-maximum) |
 | [0410-split-array-largest-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0540-single-element-in-a-sorted-array) |
@@ -71,6 +72,7 @@
 | [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
 | [0131-palindrome-partitioning](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0678-valid-parenthesis-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0907-sum-of-subarray-minimums) |
 ## Bracket Sequences
@@ -128,6 +130,7 @@
 | [0055-jump-game](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0678-valid-parenthesis-string) |
 ## Prefix Sum
 |  |
@@ -239,4 +242,8 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0146-lru-cache) |
+## Sorting
+|  |
+| ------- |
+| [0435-non-overlapping-intervals](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0435-non-overlapping-intervals) |
 <!---LeetCode Topics End-->
