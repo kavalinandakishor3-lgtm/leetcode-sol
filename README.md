@@ -20,6 +20,7 @@
 | [0039-combination-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0051-n-queens) |
+| [0055-jump-game](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
@@ -64,6 +65,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0022-generate-parentheses) |
+| [0055-jump-game](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0055-jump-game) |
 | [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
 | [0131-palindrome-partitioning](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0410-split-array-largest-sum) |
@@ -119,6 +121,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0410-split-array-largest-sum) |
 ## Prefix Sum
