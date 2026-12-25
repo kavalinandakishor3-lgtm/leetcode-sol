@@ -5,15 +5,18 @@
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0102-binary-tree-level-order-traversal) |
+| [0662-maximum-width-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0662-maximum-width-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0662-maximum-width-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0662-maximum-width-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0102-binary-tree-level-order-traversal) |
+| [0662-maximum-width-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0662-maximum-width-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Array
 |  |
@@ -277,4 +280,5 @@
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0102-binary-tree-level-order-traversal) |
+| [0662-maximum-width-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0662-maximum-width-of-binary-tree) |
 <!---LeetCode Topics End-->
