@@ -169,6 +169,7 @@
 | [0141-linked-list-cycle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0160-intersection-of-two-linked-lists) |
+| [0295-find-median-from-data-stream](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0295-find-median-from-data-stream) |
 | [0876-middle-of-the-linked-list](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0876-middle-of-the-linked-list) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Floyd's Cycle Finding Algorithm
@@ -205,6 +206,7 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0239-sliding-window-maximum) |
+| [0295-find-median-from-data-stream](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0295-find-median-from-data-stream) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Monotonic Queue
 |  |
@@ -245,6 +247,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0146-lru-cache) |
+| [0295-find-median-from-data-stream](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0295-find-median-from-data-stream) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -253,6 +256,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0295-find-median-from-data-stream) |
 | [0435-non-overlapping-intervals](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0435-non-overlapping-intervals) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Divide and Conquer
@@ -263,4 +267,8 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0215-kth-largest-element-in-an-array) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
