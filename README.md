@@ -6,6 +6,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0094-binary-tree-inorder-traversal) |
 | [0102-binary-tree-level-order-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0102-binary-tree-level-order-traversal) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0543-diameter-of-binary-tree) |
@@ -27,6 +28,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0094-binary-tree-inorder-traversal) |
 | [0102-binary-tree-level-order-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0102-binary-tree-level-order-traversal) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0543-diameter-of-binary-tree) |
@@ -46,6 +48,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0090-subsets-ii) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0162-find-peak-element) |
@@ -112,6 +115,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0037-sudoku-solver](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0037-sudoku-solver) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0142-linked-list-cycle-ii) |
@@ -284,6 +288,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0215-kth-largest-element-in-an-array) |
 ## Quickselect
 |  |
