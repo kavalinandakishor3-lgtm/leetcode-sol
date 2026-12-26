@@ -11,6 +11,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0662-maximum-width-of-binary-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
@@ -33,6 +34,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0662-maximum-width-of-binary-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Array
@@ -317,4 +319,8 @@
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0701-insert-into-a-binary-search-tree) |
 <!---LeetCode Topics End-->
