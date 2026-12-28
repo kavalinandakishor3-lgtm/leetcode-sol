@@ -25,6 +25,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0098-validate-binary-search-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0200-number-of-islands) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -68,6 +69,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0162-find-peak-element) |
+| [0200-number-of-islands](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0239-sliding-window-maximum) |
@@ -160,6 +162,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0200-number-of-islands) |
 ## Binary Search
 |  |
 | ------- |
@@ -237,6 +240,7 @@
 | ------- |
 | [0037-sudoku-solver](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0037-sudoku-solver) |
 | [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0200-number-of-islands) |
 ## Dancing Links
 |  |
 | ------- |
@@ -324,6 +328,7 @@
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0200-number-of-islands) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
