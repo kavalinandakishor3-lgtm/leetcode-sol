@@ -82,6 +82,7 @@
 | [0875-koko-eating-bananas](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0875-koko-eating-bananas) |
 | [0907-sum-of-subarray-minimums](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0907-sum-of-subarray-minimums) |
 | [0930-binary-subarrays-with-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0930-binary-subarrays-with-sum) |
+| [0994-rotting-oranges](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -241,6 +242,7 @@
 | [0037-sudoku-solver](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0037-sudoku-solver) |
 | [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0994-rotting-oranges) |
 ## Dancing Links
 |  |
 | ------- |
@@ -332,6 +334,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0994-rotting-oranges](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0994-rotting-oranges) |
 ## DP on Trees
 |  |
 | ------- |
