@@ -35,6 +35,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0662-maximum-width-of-binary-tree) |
 | [0785-is-graph-bipartite](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0785-is-graph-bipartite) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1631-path-with-minimum-effort](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1631-path-with-minimum-effort) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -88,6 +89,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1631-path-with-minimum-effort](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1631-path-with-minimum-effort) |
 | [2104-sum-of-subarray-ranges](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2104-sum-of-subarray-ranges) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Backtracking
@@ -167,6 +169,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0785-is-graph-bipartite) |
+| [1631-path-with-minimum-effort](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1631-path-with-minimum-effort) |
 ## Binary Search
 |  |
 | ------- |
@@ -176,6 +179,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0540-single-element-in-a-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1004-max-consecutive-ones-iii) |
+| [1631-path-with-minimum-effort](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1631-path-with-minimum-effort) |
 ## Greedy
 |  |
 | ------- |
@@ -246,6 +250,7 @@
 | [0085-maximal-rectangle](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0994-rotting-oranges) |
+| [1631-path-with-minimum-effort](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1631-path-with-minimum-effort) |
 ## Dancing Links
 |  |
 | ------- |
@@ -260,6 +265,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0295-find-median-from-data-stream) |
+| [1631-path-with-minimum-effort](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1631-path-with-minimum-effort) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Monotonic Queue
 |  |
@@ -340,6 +346,7 @@
 | [0785-is-graph-bipartite](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0785-is-graph-bipartite) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0994-rotting-oranges) |
+| [1631-path-with-minimum-effort](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1631-path-with-minimum-effort) |
 ## DP on Trees
 |  |
 | ------- |
@@ -384,4 +391,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0207-course-schedule) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
