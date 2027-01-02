@@ -91,6 +91,7 @@
 | [0994-rotting-oranges](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1049-last-stone-weight-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1049-last-stone-weight-ii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1631-path-with-minimum-effort](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1631-path-with-minimum-effort) |
 | [2104-sum-of-subarray-ranges](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/2104-sum-of-subarray-ranges) |
@@ -131,6 +132,7 @@
 | [0494-target-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0494-target-sum) |
 | [0678-valid-parenthesis-string](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0678-valid-parenthesis-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0907-sum-of-subarray-minimums) |
+| [1049-last-stone-weight-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1049-last-stone-weight-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -407,8 +409,10 @@
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/kavalinandakishor3-lgtm/leetcode-sol/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
